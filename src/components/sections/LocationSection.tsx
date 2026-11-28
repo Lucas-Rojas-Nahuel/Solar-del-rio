@@ -37,8 +37,8 @@ export function LocationSection() {
           </div>
 
           <div className="mt-8 grid grid-cols-2 gap-3">
-            <InfoBadge label="Check-in" value="13:00 hs" />
-            <InfoBadge label="Check-out" value="10:00 hs" />
+            <InfoBadge label="Ingreso" value="13:00 hs" />
+            <InfoBadge label="Egreso" value="10:00 hs" />
           </div>
 
           <div className="mt-8 border-t border-[#556B4E]/12 pt-7">
