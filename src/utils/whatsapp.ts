@@ -6,7 +6,7 @@ export interface WhatsAppQuery {
 }
 
 // Reemplaza por el número real con código de país (sin + ni espacios), ej: '5493777000000'
-const WHATSAPP_NUMBER = ''
+const WHATSAPP_NUMBER = '5493777805126'
 
 export function buildWhatsAppHref({ unit, checkIn, checkOut, guests }: WhatsAppQuery = {}): string {
   const details =
