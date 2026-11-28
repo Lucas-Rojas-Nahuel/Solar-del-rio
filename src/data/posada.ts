@@ -1,6 +1,6 @@
-import heroImage from "../assets/solar-hero.png";
-import roomImage from "../assets/habitacion.png";
-import apartmentImage from "../assets/departamento.png";
+import heroImage from "../assets/solar-hero.avif";
+import roomImage from "../assets/habitacion.avif";
+import apartmentImage from "../assets/departamento.avif";
 import type { IconName } from "../components/ui/Icon";
  
 
