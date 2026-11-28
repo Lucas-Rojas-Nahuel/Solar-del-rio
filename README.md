@@ -2,7 +2,7 @@
 
 Landing page de conversión desarrollada para **Solar del Río**, una posada familiar ubicada en una casona histórica reciclada en Esquina, Corrientes, Argentina. El objetivo del proyecto es facilitar las consultas directas de disponibilidad a través de WhatsApp —sin comisiones de intermediarios— y potenciar la visibilidad del establecimiento en Google Maps.
 
-> **Demo en vivo:** [Ver sitio desplegado](#) *(Reemplazar por enlace de Vercel o Netlify)*
+> **Demo en vivo:** [[Ver sitio desplegado](https://solardelrio.netlify.app/)].
 
 ---
 
