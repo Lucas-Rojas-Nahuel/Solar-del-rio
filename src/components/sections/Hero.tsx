@@ -38,7 +38,7 @@ export function Hero() {
       <div className="absolute inset-x-0 bottom-0 z-10 translate-y-[46%] px-4 sm:px-5">
         <div className="booking-shadow mx-auto max-w-[1120px] rounded-[22px] bg-white p-3 sm:p-4">
           <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_.75fr_auto] lg:items-stretch">
-            <BookingField label="Check-in" icon="calendar">
+            <BookingField label="Ingreso" icon="calendar">
               <input
                 type="date"
                 value={checkIn}
@@ -48,7 +48,7 @@ export function Hero() {
               />
             </BookingField>
 
-            <BookingField label="Check-out" icon="calendar">
+            <BookingField label="Egreso" icon="calendar">
               <input
                 type="date"
                 value={checkOut}
